@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Seongmin"
   pronouns         : # example: "she/her"  
-  bio              : "Biomaterials, Nanoscale Mechanics, Nucleic Nanotechnology"
+  bio              : "Biomaterials, Nanoscale Mechanics, Nucleic acid Nanotechnology"
   location         : "Earth"
   employer         : "Purdue University"
   uri              : # URL
-  email            : "seo139@purdue.ed.u" 
+  email            : "seo139@purdue.edu" 
 
   # Academic websites
   academia         : # URL
