@@ -24,10 +24,10 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Seongmin"
+  name             : "Seongmin Seo"
   pronouns         : # example: "she/her"  
-  bio              : "Biomaterials, Nanoscale Mechanics, Nucleic acid Nanotechnology"
-  location         : "Earth"
+  bio              : "Biomaterials, Nanoscale Mechanics, Nucleic Acid Nanotechnology"
+  location         : "West Lafayette, IN, United States"
   employer         : "Purdue University"
   uri              : # URL
   email            : "seo139@purdue.edu" 
