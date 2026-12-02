@@ -23,7 +23,7 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "ID_card.png"
+  avatar           : "image2.png"
   name             : "Seongmin Seo"
   pronouns         : # example: "she/her"  
   bio              : "Biomaterials, Nanoscale Mechanics, Nucleic Acid Nanotechnology"
@@ -38,7 +38,7 @@ author:
   googlescholar    : "https://scholar.google.co.kr/citations?user=XDvSFJYAAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0002-9542-4425"
+  orcid            : #"https://orcid.org/my-orcid?orcid=0000-0002-9542-4425"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
