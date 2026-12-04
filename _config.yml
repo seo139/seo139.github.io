@@ -28,7 +28,9 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Biomaterials, Nanoscale Mechanics, Nucleic Acid Nanotechnology"
   location         : "West Lafayette, IN, USA"
+  location_url     : "https://maps.app.goo.gl/8SYPZdDJhDZ5edpP9"
   employer         : "Purdue University"
+  employer_url     : "https://www.google.com/maps/search/?api=1&query=Purdue+University+West+Lafayette+IN"
   uri              : # URL
   email            : "seo139@purdue.edu" 
 
@@ -66,7 +68,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "linkedin.com/in/seongmin-seo-9706a5183"
+  linkedin         : "seongmin-seo-9706a5183"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
