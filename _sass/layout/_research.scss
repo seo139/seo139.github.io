@@ -3,8 +3,8 @@
    ========================================================================== */
 
 $home-accent: #cfb991;   // Purdue gold
-$home-hero-a: #1e3932;   // Starbucks house green
-$home-hero-b: #00704a;   // Starbucks green
+$home-hero-a: #0c231b;   // deep forest green
+$home-hero-b: #1e3932;   // Starbucks house green
 
 .home {
   width: 100%;
@@ -15,14 +15,14 @@ $home-hero-b: #00704a;   // Starbucks green
 
 /* ---------- Hero ---------- */
 .home-hero {
-  background: radial-gradient(ellipse at 70% 20%, rgba(212, 233, 226, 0.18), transparent 60%),
+  background: radial-gradient(ellipse at 70% 20%, rgba(0, 112, 74, 0.35), transparent 60%),
               linear-gradient(135deg, $home-hero-a 0%, $home-hero-b 100%);
   color: #fff;
   text-align: center;
   padding: 4.5em 1.5em 4em;
 
   &__inner {
-    max-width: 900px;
+    max-width: 1100px;
     margin: 0 auto;
   }
 
@@ -39,7 +39,7 @@ $home-hero-b: #00704a;   // Starbucks green
 
   &__tagline {
     margin: 0.9em auto 0;
-    max-width: 720px;
+    white-space: nowrap;
     font-size: 1.05em;
     font-weight: 700;
     letter-spacing: 0.14em;
@@ -47,7 +47,10 @@ $home-hero-b: #00704a;   // Starbucks green
     text-transform: uppercase;
     color: $home-accent;
 
-    @media (max-width: 600px) { font-size: 0.85em; }
+    @media (max-width: 900px) {
+      white-space: normal;
+      font-size: 0.85em;
+    }
   }
 
   &__sub {
@@ -64,6 +67,7 @@ $home-hero-b: #00704a;   // Starbucks green
   padding: 2.8em 0 0;
 
   &--about {
+    scroll-margin-top: 3.5em;
     max-width: 1100px;
     margin: 0 auto;
     padding: 3em 1.5em 3em;

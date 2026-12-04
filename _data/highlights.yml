@@ -3,6 +3,21 @@
 # video: path to an .mp4 (looping, muted); image: path to a still image
 # fit: cover (fill the tile) or contain (show the whole picture on white)
 
+- title: "3D auxetic DNA metastructure"
+  venue: "JACS Au 2026"
+  link: /publication/2026-10-01-auxetic-dna-metastructures
+  video: /images/research/auxetic-6hb.mp4
+  poster: /images/research/auxetic-6hb.jpg
+  span: 1
+  fit: contain
+
+- title: "Negative Poisson's ratio at the nanoscale"
+  venue: "JACS Au 2026"
+  link: /publication/2026-10-01-auxetic-dna-metastructures
+  image: /images/research/auxetic-toc.png
+  span: 2
+  fit: contain
+
 - title: "DNA Jitterbug transformer"
   venue: "Nat. Commun. 2026"
   link: /publication/2026-08-01-dna-jitterbug-transformer
@@ -25,28 +40,19 @@
   span: 2
   fit: contain
 
-- title: "DNA origami at the cell interface"
-  venue: "Adv. Sci. 2025"
-  link: /publication/2025-02-14-dna-origami-cyanine-kras
-  video: /images/research/cell-uptake.mp4
-  poster: /images/research/cell-uptake.jpg
-  span: 1
-  fit: cover
-  dark: true
-
-- title: "3D auxetic DNA metastructure"
-  venue: "JACS Au 2026"
-  link: /publication/2026-10-01-auxetic-dna-metastructures
-  video: /images/research/auxetic-6hb.mp4
-  poster: /images/research/auxetic-6hb.jpg
+- title: "DNA tiles for intracellular neuronal recording"
+  venue: "Nat. Nanotechnol. 2026"
+  link: /publication/2026-06-01-neuronal-recordings-dna-tiles
+  image: /images/research/dna-tile-neuron.png
   span: 1
   fit: contain
 
-- title: "Negative Poisson's ratio at the nanoscale"
-  venue: "JACS Au 2026"
-  link: /publication/2026-10-01-auxetic-dna-metastructures
-  image: /images/research/auxetic-toc.png
-  span: 2
+- title: "Ligated DNA crystal under tension"
+  venue: "Nanoscale Horiz. 2025"
+  link: /publication/2025-12-01-ligated-dna-crystals-md
+  video: /images/research/crystal-6t.mp4
+  poster: /images/research/crystal-6t.jpg
+  span: 1
   fit: contain
 
 - title: "Mechanical frustration in DNA lattices"
@@ -57,17 +63,11 @@
   span: 1
   fit: contain
 
-- title: "Ligated DNA crystal under tension"
-  venue: "Nanoscale Horiz. 2025"
-  link: /publication/2025-01-01-ligated-dna-crystals-md
-  video: /images/research/crystal-6t.mp4
-  poster: /images/research/crystal-6t.jpg
+- title: "DNA origami at the cell interface"
+  venue: "Adv. Sci. 2025"
+  link: /publication/2025-02-14-dna-origami-cyanine-kras
+  video: /images/research/cell-uptake.mp4
+  poster: /images/research/cell-uptake.jpg
   span: 1
-  fit: contain
-
-- title: "DNA tiles for intracellular neuronal recording"
-  venue: "Nat. Nanotechnol. 2026"
-  link: /publication/2026-06-01-neuronal-recordings-dna-tiles
-  image: /images/research/dna-tile-neuron.png
-  span: 1
-  fit: contain
+  fit: cover
+  dark: true

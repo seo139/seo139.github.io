@@ -1,8 +1,8 @@
 ---
 permalink: /
 layout: home
-title: "Seongmin (Bruno) Seo"
-hero_title: "Seongmin (Bruno) Seo"
+title: "Seongmin Seo"
+hero_title: "Seongmin Seo"
 hero_tagline: "Engineering DNA into nanoscale machines and materials"
 hero_sub: "Ph.D. Student · Mechanical Engineering · Purdue University"
 author_profile: false

@@ -54,7 +54,7 @@ layout: default
           {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}" aria-label="Google Scholar"><i class="ai ai-google-scholar ai-fw"></i></a></li>{% endif %}
           {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}" aria-label="LinkedIn"><i class="fab fa-fw fa-linkedin"></i></a></li>{% endif %}
           {% if author.github %}<li><a href="https://github.com/{{ author.github }}" aria-label="GitHub"><i class="fab fa-fw fa-github"></i></a></li>{% endif %}
-          <li><a href="{{ base_path }}/cv/" aria-label="CV"><i class="fas fa-fw fa-file-lines"></i></a></li>
+          <li><a href="{{ base_path }}/files/Seongmin_Seo_CV.pdf" download aria-label="CV (PDF)"><i class="fas fa-fw fa-file-lines"></i></a></li>
         </ul>
         <p class="home-about__meta">
           {% if author.employer_url %}<a href="{{ author.employer_url }}" target="_blank" rel="noopener">{% endif %}<i class="fas fa-fw fa-building-columns"></i> {{ author.employer }}{% if author.employer_url %}</a>{% endif %}<br>

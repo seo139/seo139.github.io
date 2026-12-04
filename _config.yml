@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Seongmin (Bruno) Seo"
+title                    : "Seongmin Seo"
 title_separator          : "-"
 name                     : &name "Seongmin Seo"
-description              : &description "Seongmin (Bruno) Seo — Ph.D. student in Mechanical Engineering at Purdue University working on DNA nanotechnology and molecular robotics"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Seongmin Seo — Ph.D. student in Mechanical Engineering at Purdue University working on DNA nanotechnology and molecular robotics"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://seo139.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
