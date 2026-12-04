@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+<a class="cv-download" href="{{ base_path }}/files/Seongmin_Seo_CV.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)</a>
+
 Education
 ======
 * **Ph.D. in Mechanical Engineering**, Purdue University, West Lafayette, IN (Aug. 2023 – present)
