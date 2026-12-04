@@ -1,0 +1,98 @@
+# Research highlight tiles on the home page.
+# span: 1 = square tile, 2 = wide tile (two columns)
+# video: path to an .mp4 (looping, muted); image: path to a still image
+# fit: cover (fill the tile) or contain (show the whole picture on white)
+
+- title: "DNA Jitterbug transformer"
+  venue: "Nat. Commun. 2026"
+  link: /publication/2026-08-01-dna-jitterbug-transformer
+  video: /images/research/jitterbug-oxdna.mp4
+  poster: /images/research/jitterbug-oxdna.jpg
+  span: 1
+  fit: contain
+
+- title: "Octahedron ↔ cuboctahedron transformation"
+  venue: "Nat. Commun. 2026"
+  link: /publication/2026-08-01-dna-jitterbug-transformer
+  image: /images/research/jitterbug-states.png
+  span: 2
+  fit: contain
+
+- title: "Light-gated transport into synthetic cells"
+  venue: "Nat. Commun. 2026"
+  link: /publication/2026-08-01-dna-jitterbug-transformer
+  image: /images/research/jitterbug-membrane.png
+  span: 2
+  fit: contain
+
+- title: "DNA origami at the cell interface"
+  venue: "Adv. Sci. 2025"
+  link: /publication/2025-02-14-dna-origami-cyanine-kras
+  video: /images/research/cell-uptake.mp4
+  poster: /images/research/cell-uptake.jpg
+  span: 1
+  fit: cover
+  dark: true
+
+- title: "3D auxetic DNA metastructure"
+  venue: "JACS Au 2026"
+  link: /publication/2026-10-01-auxetic-dna-metastructures
+  video: /images/research/auxetic-6hb.mp4
+  poster: /images/research/auxetic-6hb.jpg
+  span: 1
+  fit: contain
+
+- title: "Negative Poisson's ratio at the nanoscale"
+  venue: "JACS Au 2026"
+  link: /publication/2026-10-01-auxetic-dna-metastructures
+  image: /images/research/auxetic-toc.png
+  span: 2
+  fit: contain
+
+- title: "Mechanical frustration in DNA lattices"
+  venue: "Nat. Commun. 2025"
+  link: /publication/2025-06-01-mechanical-frustration-dna-origami
+  video: /images/research/frustration-a.mp4
+  poster: /images/research/frustration-a.jpg
+  span: 1
+  fit: contain
+
+- title: "Mechanical frustration in DNA lattices"
+  venue: "Nat. Commun. 2025"
+  link: /publication/2025-06-01-mechanical-frustration-dna-origami
+  video: /images/research/frustration-b.mp4
+  poster: /images/research/frustration-b.jpg
+  span: 1
+  fit: contain
+
+- title: "Ligated DNA crystal under tension (6T)"
+  venue: "Nanoscale Horiz. 2025"
+  link: /publication/2025-01-01-ligated-dna-crystals-md
+  video: /images/research/crystal-6t.mp4
+  poster: /images/research/crystal-6t.jpg
+  span: 1
+  fit: contain
+
+- title: "Ligated DNA crystal under tension (4T)"
+  venue: "Nanoscale Horiz. 2025"
+  link: /publication/2025-01-01-ligated-dna-crystals-md
+  video: /images/research/crystal-4t.mp4
+  poster: /images/research/crystal-4t.jpg
+  span: 1
+  fit: contain
+
+- title: "Ligated DNA crystal, major directions (4T)"
+  venue: "Nanoscale Horiz. 2025"
+  link: /publication/2025-01-01-ligated-dna-crystals-md
+  video: /images/research/crystal-4t-major.mp4
+  poster: /images/research/crystal-4t-major.jpg
+  span: 1
+  fit: contain
+
+- title: "Ligated DNA crystal under tension (2T)"
+  venue: "Nanoscale Horiz. 2025"
+  link: /publication/2025-01-01-ligated-dna-crystals-md
+  video: /images/research/crystal-2t.mp4
+  poster: /images/research/crystal-2t.jpg
+  span: 1
+  fit: contain

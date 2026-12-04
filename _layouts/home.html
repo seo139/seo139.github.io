@@ -1,0 +1,99 @@
+---
+layout: default
+---
+
+{% include base_path %}
+{% assign author = site.author %}
+
+<div class="home" role="main">
+
+  <section class="home-hero">
+    <div class="home-hero__inner">
+      <h1 class="home-hero__name">{{ page.hero_title | default: author.name }}</h1>
+      <p class="home-hero__tagline">{{ page.hero_tagline }}</p>
+      <p class="home-hero__sub">{{ page.hero_sub }}</p>
+    </div>
+  </section>
+
+  <section class="home-section home-section--highlights" id="research">
+    <span class="home-dot" aria-hidden="true"></span>
+    <h2 class="home-heading">Research Highlights</h2>
+
+    <div class="tile-grid">
+      {% for item in site.data.highlights %}
+      <a class="tile tile--span{{ item.span | default: 1 }}{% if item.dark %} tile--dark{% endif %}" href="{{ base_path }}{{ item.link }}">
+        <div class="tile__media tile__media--{{ item.fit | default: 'contain' }}">
+          {% if item.video %}
+          <video muted loop playsinline preload="none" data-lazy-video poster="{{ base_path }}{{ item.poster }}" aria-label="{{ item.title }}">
+            <source data-src="{{ base_path }}{{ item.video }}" type="video/mp4">
+          </video>
+          {% else %}
+          <img src="{{ base_path }}{{ item.image }}" alt="{{ item.title }}" loading="lazy">
+          {% endif %}
+        </div>
+        <div class="tile__caption">
+          <span class="tile__title">{{ item.title }}</span>
+          <span class="tile__venue">{{ item.venue }}</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="home-section home-section--about" id="about">
+    <span class="home-dot" aria-hidden="true"></span>
+    <h2 class="home-heading">About Me</h2>
+
+    <div class="home-about">
+      <div class="home-about__profile">
+        <img class="home-about__photo" src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}">
+        <p class="home-about__name">{{ author.name }}</p>
+        <p class="home-about__bio">{{ author.bio }}</p>
+        <ul class="home-about__links">
+          {% if author.email %}<li><a href="mailto:{{ author.email }}" aria-label="Email"><i class="fas fa-fw fa-envelope"></i></a></li>{% endif %}
+          {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}" aria-label="Google Scholar"><i class="ai ai-google-scholar ai-fw"></i></a></li>{% endif %}
+          {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}" aria-label="LinkedIn"><i class="fab fa-fw fa-linkedin"></i></a></li>{% endif %}
+          {% if author.github %}<li><a href="https://github.com/{{ author.github }}" aria-label="GitHub"><i class="fab fa-fw fa-github"></i></a></li>{% endif %}
+          <li><a href="{{ base_path }}/cv/" aria-label="CV"><i class="fas fa-fw fa-file-lines"></i></a></li>
+        </ul>
+        <p class="home-about__meta">
+          {% if author.employer_url %}<a href="{{ author.employer_url }}" target="_blank" rel="noopener">{% endif %}<i class="fas fa-fw fa-building-columns"></i> {{ author.employer }}{% if author.employer_url %}</a>{% endif %}<br>
+          {% if author.location_url %}<a href="{{ author.location_url }}" target="_blank" rel="noopener">{% endif %}<i class="fas fa-fw fa-location-dot"></i> {{ author.location }}{% if author.location_url %}</a>{% endif %}
+        </p>
+      </div>
+      <div class="home-about__text">
+        {{ content }}
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  (function () {
+    var vids = document.querySelectorAll('video[data-lazy-video]');
+    function load(v) {
+      if (v.dataset.loaded) { return; }
+      var s = v.querySelector('source[data-src]');
+      if (s) { s.src = s.dataset.src; v.load(); }
+      v.dataset.loaded = '1';
+    }
+    if (!('IntersectionObserver' in window)) {
+      vids.forEach(function (v) { load(v); v.play(); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) {
+          load(v);
+          var p = v.play();
+          if (p && p.catch) { p.catch(function () {}); }
+        } else {
+          v.pause();
+        }
+      });
+    }, { rootMargin: '200px 0px' });
+    vids.forEach(function (v) { io.observe(v); });
+  })();
+</script>
