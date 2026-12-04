@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Seongmin (Bruno) Seo"
 title_separator          : "-"
 name                     : &name "Seongmin Seo"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Seongmin (Bruno) Seo — Ph.D. student in Mechanical Engineering at Purdue University working on DNA nanotechnology and molecular robotics"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://seo139.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -27,7 +27,7 @@ author:
   name             : "Seongmin Seo"
   pronouns         : # example: "she/her"  
   bio              : "Biomaterials, Nanoscale Mechanics, Nucleic Acid Nanotechnology"
-  location         : "https://maps.app.goo.gl/8SYPZdDJhDZ5edpP9"
+  location         : "West Lafayette, IN, USA"
   employer         : "Purdue University"
   uri              : # URL
   email            : "seo139@purdue.edu" 
@@ -51,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "seo139"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -84,10 +84,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'
+  preprints:
+    title: 'Preprints'
+  books:
+    title: 'Book Chapters'
   conferences:
     title: 'Conference Papers'
 

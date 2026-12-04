@@ -1,0 +1,12 @@
+---
+title: "A Nanoscale Jitterbug Transformer from DNA"
+collection: publications
+category: manuscripts
+permalink: /publication/2026-08-01-dna-jitterbug-transformer
+date: 2026-08-01
+venue: 'Nature Communications'
+excerpt: 'A 3D DNA origami structure that reconfigures between octahedral and cuboctahedral states upon chemical and optical signals while keeping a Poisson&#39;s ratio of −1.'
+paperurl: 'https://doi.org/10.1038/s41467-026-74070-4'
+citation: '<b>Seo, S.</b>; Swett, A. A.; Kesama, M. R.; Madhvacharyula, A. S.; Li, R.; Du, Y.; Eder, M.; Simmel, F. C.; Choi, J. H. A Nanoscale Jitterbug Transformer from DNA. <i>Nat. Commun.</i> <b>2026</b>, <i>17</i>, 7244.'
+---
+[Link to article](https://doi.org/10.1038/s41467-026-74070-4)
