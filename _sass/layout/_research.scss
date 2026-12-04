@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Research highlights (home page)
+   ========================================================================== */
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25em;
+  margin: 1em 0 2em;
+
+  @media (max-width: 700px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.research-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--global-border-color);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--global-bg-color);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+  }
+
+  &__media {
+    aspect-ratio: 4 / 3;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    video,
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      margin: 0;
+    }
+
+    &--dark {
+      background: #000;
+      video, img { object-fit: cover; }
+    }
+  }
+
+  &__body {
+    padding: 0.8em 1em 1em;
+    font-size: 0.85em;
+    line-height: 1.5;
+
+    h3 {
+      margin: 0 0 0.35em;
+      font-size: 1.05em;
+    }
+
+    p {
+      margin: 0 0 0.5em;
+    }
+  }
+
+  &__links {
+    font-size: 0.9em;
+    color: var(--global-text-color-light);
+  }
+}
+
+.figure-wide {
+  margin: 1em 0 1.5em;
+  text-align: center;
+
+  img, video {
+    max-width: 100%;
+    border-radius: 6px;
+    background: #fff;
+  }
+
+  figcaption {
+    font-size: 0.75em;
+    color: var(--global-fig-caption-color);
+    margin-top: 0.4em;
+  }
+}
