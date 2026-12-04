@@ -295,3 +295,10 @@ $home-hero-b: #3d2a78;
     margin-top: 0.4em;
   }
 }
+
+/* The theme pins the footer to the viewport bottom; on the long home page
+   that bar covers the tiles, so let it sit after the content instead. */
+body:has(.home) .page__footer {
+  position: relative;
+  bottom: auto;
+}
