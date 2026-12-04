@@ -3,8 +3,8 @@
    ========================================================================== */
 
 $home-accent: #cfb991;   // Purdue gold
-$home-hero-a: #151a38;
-$home-hero-b: #3d2a78;
+$home-hero-a: #1e3932;   // Starbucks house green
+$home-hero-b: #00704a;   // Starbucks green
 
 .home {
   width: 100%;
@@ -15,7 +15,7 @@ $home-hero-b: #3d2a78;
 
 /* ---------- Hero ---------- */
 .home-hero {
-  background: radial-gradient(ellipse at 70% 20%, rgba(120, 90, 220, 0.45), transparent 60%),
+  background: radial-gradient(ellipse at 70% 20%, rgba(212, 233, 226, 0.18), transparent 60%),
               linear-gradient(135deg, $home-hero-a 0%, $home-hero-b 100%);
   color: #fff;
   text-align: center;

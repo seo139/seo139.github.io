@@ -57,15 +57,7 @@
   span: 1
   fit: contain
 
-- title: "Mechanical frustration in DNA lattices"
-  venue: "Nat. Commun. 2025"
-  link: /publication/2025-06-01-mechanical-frustration-dna-origami
-  video: /images/research/frustration-b.mp4
-  poster: /images/research/frustration-b.jpg
-  span: 1
-  fit: contain
-
-- title: "Ligated DNA crystal under tension (6T)"
+- title: "Ligated DNA crystal under tension"
   venue: "Nanoscale Horiz. 2025"
   link: /publication/2025-01-01-ligated-dna-crystals-md
   video: /images/research/crystal-6t.mp4
@@ -73,26 +65,9 @@
   span: 1
   fit: contain
 
-- title: "Ligated DNA crystal under tension (4T)"
-  venue: "Nanoscale Horiz. 2025"
-  link: /publication/2025-01-01-ligated-dna-crystals-md
-  video: /images/research/crystal-4t.mp4
-  poster: /images/research/crystal-4t.jpg
-  span: 1
-  fit: contain
-
-- title: "Ligated DNA crystal, major directions (4T)"
-  venue: "Nanoscale Horiz. 2025"
-  link: /publication/2025-01-01-ligated-dna-crystals-md
-  video: /images/research/crystal-4t-major.mp4
-  poster: /images/research/crystal-4t-major.jpg
-  span: 1
-  fit: contain
-
-- title: "Ligated DNA crystal under tension (2T)"
-  venue: "Nanoscale Horiz. 2025"
-  link: /publication/2025-01-01-ligated-dna-crystals-md
-  video: /images/research/crystal-2t.mp4
-  poster: /images/research/crystal-2t.jpg
+- title: "DNA tiles for intracellular neuronal recording"
+  venue: "Nat. Nanotechnol. 2026"
+  link: /publication/2026-06-01-neuronal-recordings-dna-tiles
+  image: /images/research/dna-tile-neuron.png
   span: 1
   fit: contain
