@@ -9,7 +9,7 @@ redirect_from:
 
 I am a Ph.D. student in Mechanical Engineering at Purdue University, advised by [Prof. Jong Hyun Choi](https://choinano.org/). I work at the intersection of nanoscale mechanics and biomolecular engineering, building programmable nanostructures and molecular machines from DNA and studying them through computational design, molecular simulation, and experiments.
 
-My goal is to turn these nanostructures into functional tools for biomedicine and materials, such as targeted drug delivery, biosensing, and interfaces with living cells. Before my Ph.D., I developed wearable soft robots at UNIST and surgical robots at LivsMed, and I bring that engineering perspective to the molecular scale.
+My goal is to turn these nanostructures into functional tools for biomedicine and materials, such as targeted drug delivery, biosensing, and interfaces with living cells. Before my Ph.D., I developed wearable soft robots at [UNIST](https://www.unist.ac.kr/) and surgical robots at [LivsMed](https://www.livsmed.com/), and I bring that engineering perspective to the molecular scale.
 
 Research interests
 ======
